@@ -22,7 +22,17 @@ Here, the 2nd question of the ICP has been solved, with embedding recent tabs, n
 
 ![](https://github.com/RithinPaul-Stack/ICP_2_WebProgramming/blob/main/Content/Screenshot%20(262).png)
 
+Here is the final output of the 2nd question of recent tabs, notifs and image
+
 ![](https://github.com/RithinPaul-Stack/ICP_2_WebProgramming/blob/main/Content/Screenshot%20(267).png)
+
+Here, the 3rd questoin of the ICP has been solved.
+
+![](https://github.com/RithinPaul-Stack/ICP_2_WebProgramming/blob/main/Content/Screenshot%20(263).png)
+
+![](https://github.com/RithinPaul-Stack/ICP_2_WebProgramming/blob/main/Content/Screenshot%20(264).png)
+
+![](https://github.com/RithinPaul-Stack/ICP_2_WebProgramming/blob/main/Content/Screenshot%20(268).png)
 
 
 

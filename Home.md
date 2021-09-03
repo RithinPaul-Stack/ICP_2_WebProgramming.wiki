@@ -10,7 +10,13 @@ Here, the first question has been solved with the usage of different in line and
 
 ![](https://github.com/RithinPaul-Stack/ICP_2_WebProgramming/blob/main/Content/Screenshot%20(258).png)
 
+Here, the 2nd question of the ICP has been solved, with embedding recent tabs, notifications and image icon.
+
 ![](https://github.com/RithinPaul-Stack/ICP_2_WebProgramming/blob/main/Content/Screenshot%20(260).png)
+
+![](https://github.com/RithinPaul-Stack/ICP_2_WebProgramming/blob/main/Content/Screenshot%20(261).png)
+
+![](https://github.com/RithinPaul-Stack/ICP_2_WebProgramming/blob/main/Content/Screenshot%20(262).png)
 
 
 

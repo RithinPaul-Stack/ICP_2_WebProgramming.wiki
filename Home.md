@@ -26,11 +26,13 @@ Here is the final output of the 2nd question of recent tabs, notifs and image
 
 ![](https://github.com/RithinPaul-Stack/ICP_2_WebProgramming/blob/main/Content/Screenshot%20(267).png)
 
-Here, the 3rd questoin of the ICP has been solved.
+Here, the 3rd questoin of the ICP has been solved. Different CSS concepts have been used in this question.
 
 ![](https://github.com/RithinPaul-Stack/ICP_2_WebProgramming/blob/main/Content/Screenshot%20(263).png)
 
 ![](https://github.com/RithinPaul-Stack/ICP_2_WebProgramming/blob/main/Content/Screenshot%20(264).png)
+
+Here is the final output of the question.
 
 ![](https://github.com/RithinPaul-Stack/ICP_2_WebProgramming/blob/main/Content/Screenshot%20(268).png)
 
